@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>歩け！アルファベット</title>
+<title>歩く！？アルファベット(脚あり)</title>
 <meta name="description" content="26文字のアルファベットが、ころびながら歩き方をおぼえて、最後に全員でレースをする3Dシミュレーション。">
 <meta property="og:type" content="website">
-<meta property="og:title" content="歩け！アルファベット">
+<meta property="og:title" content="歩く！？アルファベット(脚あり)">
 <meta property="og:description" content="26文字がころびながら歩き方をおぼえて、全員でレース。">
 <meta property="og:url" content="https://sorafjah.github.io/abc-walking3d/">
 <meta property="og:image" content="https://sorafjah.github.io/abc-walking3d/ogp.jpg">
@@ -16,7 +16,7 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:
 button{font:inherit;font-weight:700;color:#fff;background:#23262d;border:0;border-radius:999px;cursor:pointer;touch-action:manipulation}
 button:focus-visible{outline:4px solid #f4ac00;outline-offset:3px}
 #title{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:max(9vh,28px) 20px 0;text-align:center;pointer-events:none}
-#title h1{font-size:clamp(30px,8.2vw,68px);line-height:1.2;font-weight:800;color:#16474a;-webkit-text-stroke:.16em #fff;paint-order:stroke fill}
+#title h1{word-break:keep-all;overflow-wrap:anywhere;font-size:clamp(28px,7.6vw,60px);line-height:1.2;font-weight:800;color:#16474a;-webkit-text-stroke:.16em #fff;paint-order:stroke fill}
 #title p{margin-top:10px;font-size:clamp(15px,3.6vw,20px);color:#23262d;font-weight:700;-webkit-text-stroke:.3em #fff;paint-order:stroke fill}
 #play,#again{position:fixed;left:50%;transform:translateX(-50%);bottom:max(6vh,calc(env(safe-area-inset-bottom) + 20px));font-size:22px;padding:16px 44px;min-height:60px;background:#e2412b;box-shadow:0 5px 0 #97230f;pointer-events:auto;white-space:nowrap}
 #play:active,#again:active{transform:translate(-50%,4px);box-shadow:0 1px 0 #97230f}
@@ -42,6 +42,6 @@ button:focus-visible{outline:4px solid #f4ac00;outline-offset:3px}
 <div id="hud" class="off" role="status"><div id="h1"></div><div id="h2"></div></div>
 <div id="bars" class="off"><h2>すすんだ距離（26文字の平均）</h2><ol id="list"></ol></div>
 <ol id="rank"></ol><div id="big"></div>
-<div id="title"><h1>歩け！<wbr>アルファベット</h1><p>26文字が、ころびながら歩き方をおぼえます</p><button id="play">▶ 再生</button></div>
+<div id="title"><h1>歩く！？<wbr>アルファベット<wbr>(脚あり)</h1><p>26文字が、ころびながら歩き方をおぼえます</p><button id="play">▶ 再生</button></div>
 <button id="again" class="off">もう一度</button><button id="cam" class="off">カメラおまかせ</button>
 <script>/*APP*/</script></body></html>
